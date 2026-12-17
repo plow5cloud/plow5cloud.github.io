@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱桃传媒_短视频内容营销_品牌全案策划</title>
+<meta name="description" content="樱桃传媒专注品牌短视频内容营销与全案策划，提供达人孵化、直播电商、视觉制作与数据增长服务，助力企业高效获客与品牌升级。">
+<meta name="keywords" content="樱桃传媒,短视频内容营销,品牌全案策划,达人孵化,直播电商">
+<meta property="og:title" content="樱桃传媒_短视频内容营销_品牌全案策划">
+<meta property="og:description" content="樱桃传媒专注品牌短视频内容营销与全案策划，提供达人孵化、直播电商、视觉制作与数据增长服务。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='36' r='22' fill='%23d92b4b'/%3E%3Cpath d='M32 14c6 0 10-4 10-4s-4 8-10 10-10 2-10 2 4-8 10-8z' fill='%232e9e6b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --red:#d92b4b;
+  --red-dark:#b81f3c;
+  --green:#2e9e6b;
+  --ink:#1c2333;
+  --ink-2:#3b4459;
+  --muted:#6b7488;
+  --line:#e4e7ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,35,51,.08);
+  --shadow-lg:0 16px 46px rgba(28,35,51,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px;border-radius:6px;}
+::selection{background:#fbd7de;color:var(--red-dark);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.02em;}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--red);
+  background:#fde8ec;padding:.32em .9em;border-radius:999px;margin-bottom:.9em;font-weight:600;
+}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.04em;}
+.logo mark{background:none;color:var(--red);}
+.logo-dot{
+  width:2rem;height:2rem;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+  background:radial-gradient(circle at 32% 28%,#ff6b85,var(--red) 62%);
+  position:relative;flex:none;box-shadow:0 4px 12px rgba(217,43,75,.35);
+}
+.logo-dot::after{
+  content:"";position:absolute;left:38%;top:-34%;width:26%;height:46%;
+  background:var(--green);border-radius:60% 60% 20% 20%;transform:rotate(14deg);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.35rem;}
+.nav a{
+  padding:.45rem .78rem;border-radius:10px;font-size:.92rem;color:var(--ink-2);
+  transition:background .22s,color .22s;
+}
+.nav a:hover,.nav a:focus-visible{background:#f1f3f9;color:var(--red);}
+.nav a.active{color:var(--red);background:#fdeced;font-weight:600;}
+.nav-cta{
+  background:var(--red);color:#fff !important;padding:.5rem 1.05rem;border-radius:999px;
+  font-weight:600;box-shadow:0 6px 16px rgba(217,43,75,.28);transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--red-dark);transform:translateY(-1px);}
+.burger{
+  display:none;margin-left:auto;width:2.6rem;height:2.6rem;border:1px solid var(--line);
+  background:#fff;border-radius:12px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;background:
+    radial-gradient(1000px 520px at 88% 8%,#ffe4ea 0%,rgba(255,228,234,0) 62%),
+    radial-gradient(760px 460px at 6% 96%,#e2f6ec 0%,rgba(226,246,236,0) 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--red);}
+.hero-lead{font-size:clamp(1rem,1.35vw,1.1rem);color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0 1.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.22s;background:#fff;
+}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 10px 24px rgba(217,43,75,.26);}
+.btn-primary:hover{background:var(--red-dark);transform:translateY(-2px);}
+.btn-ghost{border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--red);color:var(--red);background:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border-top:1px dashed var(--line);padding-top:1.3rem;}
+.hero-stats b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--red);letter-spacing:.01em;}
+.hero-stats span{font-size:.82rem;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;}
+.float-card{
+  position:absolute;background:#fff;border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);
+  font-size:.82rem;display:flex;align-items:center;gap:.6rem;border:1px solid var(--line);
+}
+.float-card i{width:.6rem;height:.6rem;border-radius:50%;background:var(--green);flex:none;}
+.fc-1{left:-.6rem;bottom:1.1rem;}
+.fc-2{right:-.4rem;top:1.2rem;}
+.fc-2 i{background:var(--red);}
+
+/* ---------- Generic section ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{max-width:46rem;margin-bottom:2.2rem;}
+.sec-head p{color:var(--muted);}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+
+/* ---------- Services ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,var(--red),#ff8ba0);transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f2c6ce;}
+.card:hover::before{transform:scaleX(1);}
+.card .num{font-size:.8rem;font-weight:700;color:var(--green);letter-spacing:.12em;}
+.card h3{margin-top:.5rem;}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:.8rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{font-size:.76rem;background:#f3f5fa;color:var(--ink-2);padding:.2rem .62rem;border-radius:999px;border:1px solid var(--line);}
+
+/* ---------- Media / showcase ---------- */
+.showcase{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;padding:.42rem 1rem;border-radius:999px;font-size:.88rem;
+  color:var(--ink-2);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--red);color:var(--red);}
+.filter-btn[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff;font-weight:600;}
+.case-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.case{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.case img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.case:hover img{transform:scale(1.05);}
+.case-body{padding:1.05rem 1.15rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.case-body h3{font-size:1.05rem;margin-bottom:.4rem;}
+.case-body p{font-size:.9rem;color:var(--muted);flex:1;}
+.case-meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.75rem;margin-top:.4rem;}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;border:none;background:#fdeef1;color:var(--red);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;font-weight:600;transition:.2s;
+}
+.like-btn:hover{background:#fbd9e0;}
+.like-btn[aria-pressed="true"]{background:var(--red);color:#fff;}
+.empty-note{display:none;color:var(--muted);text-align:center;padding:2rem 0;font-size:.95rem;}
+.case-list.is-empty + .empty-note{display:block;}
+
+/* ---------- Insight / FAQ ---------- */
+.insights{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:start;}
+.article-list{display:flex;flex-direction:column;gap:1rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem;display:flex;gap:1rem;
+  transition:.22s;
+}
+.article:hover{border-color:#f0c3cc;box-shadow:var(--shadow);}
+.article time{font-size:.78rem;color:var(--red);font-weight:600;white-space:nowrap;padding-top:.25rem;}
+.article h3{font-size:1rem;margin-bottom:.3rem;}
+.article p{font-size:.9rem;color:var(--muted);margin:0;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--red);font-size:1.05rem;transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--muted);margin:0;}
+
+/* ---------- Showreel / vibe ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(1.4rem,3.4vw,2.6rem);
+  box-shadow:var(--shadow);
+}
+.split img{border-radius:18px;aspect-ratio:5/4;object-fit:cover;}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.checklist li{display:flex;gap:.65rem;font-size:.95rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"✓";flex:none;width:1.35rem;height:1.35rem;border-radius:50%;background:#e6f6ee;color:var(--green);
+  display:grid;place-items:center;font-size:.78rem;font-weight:700;margin-top:.18rem;
+}
+
+/* ---------- Timeline ---------- */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:#f3c3cd;letter-spacing:.04em;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* ---------- Contact ---------- */
+.contact{
+  background:linear-gradient(135deg,#231a25 0%,#3a1f2c 55%,#5a2033 100%);color:#f6eef1;border-radius:26px;
+  padding:clamp(1.8rem,4.4vw,3.2rem);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,2.8rem);
+  align-items:center;
+}
+.contact h2{color:#fff;}
+.contact p{color:#d9c6cd;}
+.contact .eyebrow{background:rgba(217,43,75,.24);color:#ffb3c1;}
+.form{display:grid;gap:.75rem;}
+.form label{font-size:.82rem;color:#e3cfd6;}
+.form input,.form select,.form textarea{
+  width:100%;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.18);
+  background:rgba(255,255,255,.08);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.form input::placeholder,.form textarea::placeholder{color:#b9a2ab;}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid #ff9aae;outline-offset:1px;background:rgba(255,255,255,.14);}
+.form .btn-primary{justify-content:center;border:none;width:100%;}
+.form-note{font-size:.8rem;color:#c2adb5;margin:0;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#111726;color:#c3cbda;padding:clamp(2rem,4vw,2.8rem) 0 1.2rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.06em;}
+.site-footer a{color:#c3cbda;font-size:.9rem;display:block;padding:.18rem 0;transition:color .2s;}
+.site-footer a:hover{color:#ff9aae;}
+.site-footer p{font-size:.9rem;color:#9aa4b8;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8b95aa;
+}
+.footer-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#dbe2ee;
+  padding:.35rem .85rem;border-radius:999px;font-size:.8rem;transition:.2s;
+}
+.mini-btn:hover{background:rgba(217,43,75,.35);border-color:rgba(255,255,255,.3);color:#fff;}
+.mini-btn[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff;}
+
+/* ---------- Toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,120%);background:#1c2333;color:#fff;
+  padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow-lg);z-index:120;
+  transition:transform .32s ease,opacity .32s;opacity:0;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--red);font-size:1.05rem;box-shadow:var(--shadow);
+  display:grid;place-items:center;opacity:0;transform:translateY(12px);pointer-events:none;transition:.28s;z-index:110;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+.to-top:hover{background:var(--red);color:#fff;}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-3,.case-list{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .insights{grid-template-columns:1fr;}
+  .contact{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;
+    gap:0;padding:.5rem 4vw 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    transform:translateY(-12px);opacity:0;pointer-events:none;transition:.25s;
+  }
+  .nav.open{transform:none;opacity:1;pointer-events:auto;}
+  .nav a{padding:.75rem .6rem;border-bottom:1px solid #f1f3f9;border-radius:0;}
+  .nav-cta{text-align:center;margin-top:.6rem;border-radius:999px;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .grid-3,.case-list,.timeline,.grid-2,.split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem;}
+  .float-card{position:static;margin:.6rem .4rem 0;justify-content:center;}
+  .footer-grid{grid-template-columns:1fr;}
+  .article{flex-direction:column;gap:.4rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="樱桃传媒首页">
+      <span class="logo-dot" aria-hidden="true"></span>
+      <span>樱桃<mark>传媒</mark></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#services">核心服务</a>
+      <a href="#cases">精选案例</a>
+      <a href="#insight">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作咨询</a>
+      <a class="nav-cta" href="#contact">预约方案沟通</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">短视频内容营销 · 品牌全案策划</span>
+        <h1 id="hero-title">樱桃传媒：让品牌内容<em>被看见、被记住、被转化</em></h1>
+        <p class="hero-lead">樱桃传媒是一家专注短视频内容营销与品牌全案策划的内容服务机构。我们以创意为起点、以数据为刻度、以生意为终点，从选题策划、拍摄制作到账号运营、直播电商与投放放大，为品牌构建可长期复用的内容资产，让每一分传播预算都落在真实的增长上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">获取内容诊断方案</a>
+          <a class="btn btn-ghost" href="#cases">查看精选案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>860+</b><span>累计服务品牌客户</span></div>
+          <div><b>2.3亿</b><span>内容累计自然播放</span></div>
+          <div><b>14个月</b><span>客户平均续约周期</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&w=1100&q=80" alt="樱桃传媒内容拍摄团队在影棚内为品牌广告进行灯光布景与画面录制" loading="eager">
+        <div class="float-card fc-1"><i aria-hidden="true"></i>内容生产 日均 180 条</div>
+        <div class="float-card fc-2"><i aria-hidden="true"></i>达人资源池 3200+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">核心服务</span>
+        <h2 id="services-title">从内容策略到生意增长的完整链路</h2>
+        <p>樱桃传媒把品牌内容拆解为「定位—创作—分发—放大—沉淀」五个环节，每个环节都有明确的交付物与衡量指标，避免内容只做“好看”、不做“有用”。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <span class="num">01</span>
+          <h3>品牌内容策略与全案策划</h3>
+          <p>从品牌资产出发梳理人群画像、关键词地图与内容节奏，产出季度内容日历、选题库与差异化人设方案，让内容选题不再依赖灵感碰撞。</p>
+          <div class="tags"><span class="tag">品牌定位</span><span class="tag">内容日历</span><span class="tag">关键词地图</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="num">02</span>
+          <h3>短视频拍摄与视觉制作</h3>
+          <p>自有影棚与稳定制作团队，覆盖产品广告片、剧情短片、口播知识与门店实景拍摄。脚本前置审片、标准化交付节点，兼顾创意密度与出片效率。</p>
+          <div class="tags"><span class="tag">脚本策划</span><span class="tag">影棚拍摄</span><span class="tag">剪辑包装</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="num">03</span>
+          <h3>达人孵化与账号运营</h3>
+          <p>为品牌员工号、专家号与品牌自营号提供从人设设定、内容排期到粉丝互动的全流程代运营，帮助品牌沉淀属于自己的传播阵地。</p>
+          <div class="tags"><span class="tag">人设打造</span><span class="tag">账号代运营</span><span class="tag">互动管理</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="num">04</span>
+          <h3>直播电商与转化设计</h3>
+          <p>围绕货品结构、直播间场景与话术脚本进行系统化搭建，配套商品卡、切片与千川素材，提升直播间停留与成交效率。</p>
+          <div class="tags"><span class="tag">直播间搭建</span><span class="tag">货盘策略</span><span class="tag">切片素材</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="num">05</span>
+          <h3>达人矩阵与商单选品</h3>
+          <p>依托长期积累的达人资源池与数据模型，按品类、粉丝画像与转化表现进行匹配，提升商务合作的性价比与履约稳定性。</p>
+          <div class="tags"><span class="tag">达人匹配</span><span class="tag">投流放量</span><span class="tag">履约管理</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="num">06</span>
+          <h3>数据复盘与内容资产沉淀</h3>
+          <p>以完播率、互动率、搜索成交量等指标建立周度复盘机制，复盘结论直接回流到下一轮选题，让内容能力在组织内部持续累积。</p>
+          <div class="tags"><span class="tag">数据看板</span><span class="tag">周度复盘</span><span class="tag">资产库</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section id="cases" class="showcase" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">精选案例</span>
+        <h2 id="cases-title">用内容结果说话的六个真实场景</h2>
+        <p>下面的案例覆盖本地生活、新消费、家居、健康、教育与商旅六大行业，点击标签可筛选查看。案例数据为该项目的阶段复盘口径。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="案例标签筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="local" aria-pressed="false">本地生活</button>
+        <button class="filter-btn" data-filter="brand" aria-pressed="false">新消费品牌</button>
+        <button class="filter-btn" data-filter="home" aria-pressed="false">家居建材</button>
+        <button class="filter-btn" data-filter="live" aria-pressed="false">直播电商</button>
+      </div>
+
+      <div class="case-list" id="caseList">
+        <article class="case" data-cat="local reveal">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="樱桃传媒为城市餐饮品牌拍摄的门店短视频画面，展示菜品与堂食环境" loading="lazy">
+          <div class="case-body">
+            <h3>城市餐饮：门店内容矩阵</h3>
+            <p>以“一人食探店”为内容主线，连续 12 周产出 96 条门店短视频，配合团购挂载与本地达人分发，帮助门店在淡季维持稳定到店客流。</p>
+            <div class="case-meta">
+              <span>本地生活</span>
+              <button class="like-btn" aria-pressed="false" data-likes="246">👍 <span>246</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=800&q=80" alt="樱桃传媒为新消费品牌策划的产品开箱短视频拍摄现场，展示产品细节特写" loading="lazy">
+          <div class="case-body">
+            <h3>新消费：产品开箱内容线</h3>
+            <p>围绕产品核心卖点设计 7 种开箱脚本模板，配合真实用户反馈内容，形成可复制的素材库，单条内容平均完播率提升至 42%。</p>
+            <div class="case-meta">
+              <span>新消费品牌</span>
+              <button class="like-btn" aria-pressed="false" data-likes="318">👍 <span>318</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80" alt="樱桃传媒拍摄的家居整装样板间短视频截图，呈现客厅整体软装搭配效果" loading="lazy">
+          <div class="case-body">
+            <h3>家居建材：整装样板间内容</h3>
+            <p>以“装修避坑”知识内容切入，结合实景样板间拍摄，建立设计师出镜的专家号人设，半年沉淀精准留资超过 1.4 万条。</p>
+            <div class="case-meta">
+              <span>家居建材</span>
+              <button class="like-btn" aria-pressed="false" data-likes="204">👍 <span>204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="live">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80" alt="樱桃传媒直播电商团队在直播间内进行货品讲解与镜头调度的工作场景" loading="lazy">
+          <div class="case-body">
+            <h3>直播间：货盘与素材重构</h3>
+            <p>重排货品组合、重构讲解节奏并建立切片素材库，直播场均停留时长提升 61%，投流素材的点击成本下降明显。</p>
+            <div class="case-meta">
+              <span>直播电商</span>
+              <button class="like-btn" aria-pressed="false" data-likes="289">👍 <span>289</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="樱桃传媒为健康运动品牌拍摄的教练示范短视频，画面中人物展示标准训练动作" loading="lazy">
+          <div class="case-body">
+            <h3>健康运动：专家号人设孵化</h3>
+            <p>由品牌教练担任出镜主体，搭建“动作纠正 + 训练计划”内容栏目，三个月粉丝增长 18 万，带动课程咨询量持续上升。</p>
+            <div class="case-meta">
+              <span>新消费品牌</span>
+              <button class="like-btn" aria-pressed="false" data-likes="176">👍 <span>176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="local">
+          <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=800&q=80" alt="樱桃传媒团队在咖啡门店内拍摄品牌故事短片，记录咖啡师制作过程" loading="lazy">
+          <div class="case-body">
+            <h3>咖啡门店：品牌故事短片</h3>
+            <p>用纪录片式镜头记录咖啡师日常，配合城市生活主题话题分发，让门店在本地搜索场景中获得持续曝光，复购会员数稳步增长。</p>
+            <div class="case-meta">
+              <span>本地生活</span>
+              <button class="like-btn" aria-pressed="false" data-likes="231">👍 <span>231</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note">当前筛选条件下暂无案例，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- Insights -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">行业观察</span>
+        <h2 id="insight-title">内容营销正在发生的几个变化</h2>
+        <p>樱桃传媒在长期项目中观察到，品牌内容的价值正在从“曝光量”转向“可被搜索、可被复用、可被转化”的资产属性。</p>
+      </div>
+      <div class="insights">
+        <div class="article-list reveal">
+          <article class="article">
+            <time datetime="2026-11-28">2026-11-28</time>
+            <div>
+              <h3>搜索场景成为短视频内容的第二增长曲线</h3>
+              <p>越来越多用户在看完短视频后回到搜索框确认信息。品牌需要在标题、口播与画面文案中自然埋入关键词，让内容同时服务“被推荐”和“被搜索”。</p>
+            </div>
+          </article>
+          <article class="article">
+            <time datetime="2026-11-19">2026-11-19</time>
+            <div>
+              <h3>品牌自营号的价值被重新评估</h3>
+              <p>只依赖达人分发的品牌越来越难积累口碑。自营号能够沉淀真实用户反馈与品牌人格，是长期内容资产的一部分，值得按季度做内容规划而非按条采购。</p>
+            </div>
+          </article>
+          <article class="article">
+            <time datetime="2026-11-06">2026-11-06</time>
+            <div>
+              <h3>“一条内容多平台改编”降低边际成本</h3>
+              <p>拍摄一次、多平台二次剪辑的创作方式，正在成为品牌内容团队的常规做法。前期脚本预留横竖屏构图，可以显著提升素材复用率和投放效率。</p>
+            </div>
+          </article>
+          <article class="article">
+            <time datetime="2026-10-22">2026-10-22</time>
+            <div>
+              <h3>数据复盘要回到选题而不是回到报表</h3>
+              <p>复盘的意义不是证明预算花得对，而是找到下一轮选题的方向。樱桃传媒通常把完播率、互动率与转化率三类指标拆开看，分别对应选题、表达与转化设计。</p>
+            </div>
+          </article>
+        </div>
+
+        <aside class="reveal" aria-label="樱桃传媒内容方法说明">
+          <h3>一套可复用的内容判断标准</h3>
+          <p>在樱桃传媒的项目流程中，每条选题上线前都会通过三项判断：是否符合品牌定位、是否回应真实人群问题、是否具备可延展的系列结构。三项都通过的内容，才有机会成为品牌的长期栏目。</p>
+          <p>内容上线后，团队会依据播放结构曲线定位问题：前 3 秒跳出偏高，通常意味着开场表达需要重写；中段流失集中的位置，往往对应信息密度不足或节奏拖沓。</p>
+          <ul class="checklist">
+            <li>选题前置：用人话描述内容，再进入脚本</li>
+            <li>脚本双审：品牌方审卖点，团队审节奏</li>
+            <li>素材归档：按卖点、场景、人群三类标签入库</li>
+            <li>月度校准：以转化数据回看内容结构</li>
+          </ul>
+          <div style="margin-top:1.2rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+            <button class="mini-btn" id="copyLink" style="background:#fdeef1;border-color:#f6c8d2;color:#b81f3c;">复制本页链接</button>
+            <button class="mini-btn" id="favBtn" style="background:#eaf6f0;border-color:#c6e5d5;color:#237a51;" aria-pressed="false">收藏本页</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">合作流程</span>
+        <h2 id="process-title">四个阶段，把内容做成可交付的项目</h2>
+        <p>樱桃传媒以项目制方式推进合作，每个阶段都有明确的产出与确认节点，避免沟通成本挤压创作时间。</p>
+      </div>
+      <div class="timeline">
+        <div class="step reveal">
+          <h3>需求诊断</h3>
+          <p>梳理品牌现状、目标人群与历史内容表现，明确本阶段要解决的核心问题与衡量口径。</p>
+        </div>
+        <div class="step reveal">
+          <h3>策略与脚本</h3>
+          <p>输出内容策略、栏目设定与首批脚本，确认视觉调性与拍摄排期，进入制作准备。</p>
+        </div>
+        <div class="step reveal">
+          <h3>拍摄与制作</h3>
+          <p>按分镜完成拍摄，剪辑包装后交付成片与多平台适配版本，同步准备分发素材。</p>
+        </div>
+        <div class="step reveal">
+          <h3>分发与复盘</h3>
+          <p>执行投放与达人分发，按周输出数据复盘，把结论直接转化为下一轮选题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vibe -->
+  <section aria-labelledby="vibe-title">
+    <div class="wrap">
+      <div class="split reveal">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="樱桃传媒创意团队围绕内容选题进行讨论的会议场景，桌面摆放分镜脚本" loading="lazy">
+        <div>
+          <span class="eyebrow">团队与理念</span>
+          <h2 id="vibe-title">内容要好看，更要管用</h2>
+          <p>樱桃传媒的核心团队来自内容制作、品牌咨询与电商运营三个方向。我们始终相信，品牌内容不是一次性消耗品，而是一份能持续被引用、被复用、被写进销售话术的资产。</p>
+          <p>因此，团队在每一次合作中都会坚持两件事：一是把卖点翻译成用户愿意看完的表达，二是把内容数据翻译成品牌能够执行的结论。前者决定传播效率，后者决定内容是否真正服务于生意。</p>
+          <ul class="checklist">
+            <li>策略、创意、制作、运营在同一项目组内协作</li>
+            <li>脚本与成片双节点确认，交付过程透明</li>
+            <li>所有素材按标签归档，支持后续二次剪辑</li>
+            <li>复盘会议固定输出可执行的下一步动作</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于内容合作的几个高频疑问</h2>
+        <p>以下是品牌方在前期沟通中最常提出的问题，点击问题可展开查看完整回答。</p>
+      </div>
+
+      <div style="max-width:56rem;">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">樱桃传媒适合什么规模的企业合作？</button>
+          <div class="faq-a"><p>从初创团队到成熟品牌都在我们的服务范围内。规模较小的企业通常先从内容策略诊断或单条爆款脚本切入，验证内容方向后再扩展为季度内容包；已有内容团队的品牌更多选择制作承制、达人矩阵与数据复盘等模块化服务。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">一个项目周期通常是多久？</button>
+          <div class="faq-a"><p>短视频单条内容从脚本确认到成片交付一般需要 7 至 12 个工作日；季度内容包则按内容日历推进，通常以 12 周为一个完整周期，期间按周复盘并动态调整选题。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">内容效果如何衡量与验收？</button>
+          <div class="faq-a"><p>项目启动前会与品牌方共同确定衡量口径，通常包括完播率、互动率、搜索成交量、留资数量与直播转化等。樱桃传媒按周提供数据复盘，如出现内容结构性问题会同步调整选题与表达方式。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">素材版权归谁所有？</button>
+          <div class="faq-a"><p>项目内拍摄制作而成的成片与素材，按合作约定归品牌方使用，樱桃传媒可在获得授权的前提下用于案例展示。涉及达人肖像与音乐版权的部分会在交付清单中明确标注。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">可以只做直播电商模块吗？</button>
+          <div class="faq-a"><p>可以。直播电商服务可独立承接，包含货盘梳理、直播间场景改造、话术脚本与切片素材制作。如果品牌已有内容积累，我们会优先复用现有素材以降低前期成本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div>
+          <span class="eyebrow">合作咨询</span>
+          <h2 id="contact-title">聊聊你的品牌内容计划</h2>
+          <p>告诉我们你的行业、目标与预算区间，樱桃传媒将在两个工作日内回复一份初步的内容诊断建议，包含选题方向与执行节奏参考。</p>
+          <p>合作邮箱：hello@yingtaomedia.example<br>工作时间：周一至周五 09:30 — 18:30</p>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <div>
+            <label for="cname">称呼与公司</label>
+            <input id="cname" name="cname" type="text" placeholder="例如：李女士 / 某某食品" required>
+          </div>
+          <div>
+            <label for="cneed">希望合作的内容方向</label>
+            <select id="cneed" name="cneed">
+              <option>品牌内容策略与全案策划</option>
+              <option>短视频拍摄与视觉制作</option>
+              <option>达人孵化与账号运营</option>
+              <option>直播电商与转化设计</option>
+              <option>达人矩阵与商单选品</option>
+            </select>
+          </div>
+          <div>
+            <label for="cmsg">简单描述你的需求</label>
+            <textarea id="cmsg" name="cmsg" rows="3" placeholder="例如：希望为新品上市做一轮短视频内容预热"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交合作意向</button>
+          <p class="form-note" id="formNote">提交后将在两个工作日内收到内容诊断建议。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>樱桃传媒</h4>
+        <p>专注短视频内容营销与品牌全案策划的内容服务机构，以创意驱动、以数据复盘，帮助品牌构建可持续复用的内容资产。</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <a href="#services">核心服务</a>
+        <a href="#cases">精选案例</a>
+        <a href="#insight">行业观察</a>
+        <a href="#contact">合作咨询</a>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <a href="#services">短视频内容营销</a>
+        <a href="#services">品牌全案策划</a>
+        <a href="#services">达人孵化</a>
+        <a href="#services">直播电商</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>hello@yingtaomedia.example</p>
+        <p>周一至周五 09:30 — 18:30</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 樱桃传媒 · 品牌内容营销与全案策划</span>
+      <div class="footer-actions">
+        <button class="mini-btn" id="copyFooter">复制链接</button>
+        <button class="mini-btn" id="favFooter" aria-pressed="false">收藏</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"樱桃传媒",
+  "alternateName":"樱桃传媒内容营销",
+  "description":"樱桃传媒专注品牌短视频内容营销与全案策划，提供达人孵化、直播电商、视觉制作与数据增长服务。",
+  "url":"https://www.yingtaomedia.example/",
+  "email":"hello@yingtaomedia.example",
+  "foundingDate":"2018",
+  "areaServed":"中国",
+  "knowsAbout":["短视频内容营销","品牌全案策划","达人孵化","直播电商","视觉制作"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商务合作",
+    "email":"hello@yingtaomedia.example",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"樱桃传媒",
+  "url":"https://www.yingtaomedia.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yingtaomedia.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  function closeNav(){
+    nav.classList.remove('open');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A') closeNav();
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 768) closeNav();
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Case filtering ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cases = document.querySelectorAll('#caseList .case');
+  var caseList = document.getElementById('caseList');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      cases.forEach(function(c){
+        var cat = c.getAttribute('data-cat') || '';
+        var match = (f === 'all') || cat.indexOf(f) !== -1;
+        c.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      caseList.classList.toggle('is-empty', visible === 0);
+    });
+  });
+
+  /* ---------- Likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var span = btn.querySelector('span');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = base + 1;
+        showToast('已为这个案例点赞');
+      }
+    });
+  });
+
+  /* ---------- Copy link ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('页面链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  }
+  var copyLinkBtn = document.getElementById('copyLink');
+  var copyFooterBtn = document.getElementById('copyFooter');
+  if(copyLinkBtn) copyLinkBtn.addEventListener('click', copyLink);
+  if(copyFooterBtn) copyFooterBtn.addEventListener('click', copyLink);
+
+  /* ---------- Favorites ---------- */
+  function initFav(id){
+    var el = document.getElementById(id);
+    if(!el) return;
+    var saved = false;
+    try{ saved = localStorage.getItem('yt_fav') === '1'; }catch(e){}
+    el.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    el.textContent = saved ? '已收藏' : '收藏本页';
+    el.addEventListener('click', function(){
+      var now = el.getAttribute('aria-pressed') !== 'true';
+      el.setAttribute('aria-pressed', now ? 'true' : 'false');
+      el.textContent = now ? '已收藏' : '收藏本页';
+      try{ localStorage.setItem('yt_fav', now ? '1' : '0'); }catch(e){}
+      showToast(now ? '已收藏本页，稍后可再次查看' : '已取消收藏');
+    });
+  }
+  initFav('favBtn');
+  initFav('favFooter');
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        var qq = i.querySelector('.faq-q');
+        if(qq) qq.setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Contact form ---------- */
+  var form = document.getElementById('contactForm');
+  var note = document.getElementById('formNote');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('cname').value.trim();
+      if(name.length < 2){
+        note.textContent = '请先填写称呼与公司名称，至少两个字符。';
+        note.style.color = '#ffb3c1';
+        document.getElementById('cname').focus();
+        return;
+      }
+      note.textContent = '已收到你的合作意向，樱桃传媒将在两个工作日内回复内容诊断建议。';
+      note.style.color = '#a8e6c4';
+      showToast('合作意向已提交');
+      form.reset();
+    });
+  }
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Active nav ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          ro.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ ro.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
